@@ -1,0 +1,35 @@
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 输出、模型、数据文件
+output/
+outputs/
+cache/
+*.csv
+*.xlsx
+*.pkl
+*.pt
+*.h5
+*.hdf5
+
+# Streamlit
+.streamlit/.cache
+
+# IDE配置
+.idea/
+.vscode/
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
